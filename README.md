@@ -1,8 +1,8 @@
 <div id="header" align="center">
 
-<img src="./assets/github.png" width="100"/>
+<!-- <img src="./assets/github.png" width="100"/> -->
 
-<h1>Hey there, I'm Mukhammad Saidov!</h1>
+<h1>Hey there, I'm Amirjon!</h1>
 
 
 </br>
